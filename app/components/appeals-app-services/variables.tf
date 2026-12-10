@@ -104,6 +104,12 @@ variable "google_analytics_id" {
   type        = string
 }
 
+variable "google_tag_manager_enabled" {
+  default     = false
+  description = "Indicates whether google tag manager is enabled for App Service"
+  type        = bool
+}
+
 variable "google_tag_manager_id" {
   description = "The id used to connect the frontend app to Google Tag Manager"
   type        = string
@@ -177,7 +183,6 @@ variable "max_file_upload_size_in_bytes_ip" {
   description = "Max number of bytes allowed in a file upload for interested party users"
   type        = string
 }
-
 
 variable "monitoring_alerts_enabled" {
   default     = false

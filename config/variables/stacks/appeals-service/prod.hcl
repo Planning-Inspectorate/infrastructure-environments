@@ -120,10 +120,11 @@ locals {
   rule_6_enabled                                     = true
   scoping_opinion_enabled                            = true
   appellant_statement_enabled                        = true
+  google_tag_manager_enabled                         = true
   google_analytics_id                                = "G-DW8DW9TQ84"
-  google_tag_manager_id                              = "GTM-KZN7XP4"
+  google_tag_manager_id                              = "GTM-MZQJ7NGZ"
   horizon_url                                        = "http://10.224.161.68:8000"
-  log_daily_cap_gb                                   = 2.0
+  log_daily_cap_gb                                   = 2.5
   monitoring_config = {
     app_insights_web_test_enabled = true
   }

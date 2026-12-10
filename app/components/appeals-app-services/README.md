@@ -9,22 +9,22 @@ This module also contains some resources such as Service Bus and Function Apps r
 
 | Name | Version |
 |------|---------|
-| <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) | > 3.107.0 |
+| <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) | > 4 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) | > 3.107.0 |
-| <a name="provider_azurerm.tooling"></a> [azurerm.tooling](#provider\_azurerm.tooling) | > 3.107.0 |
+| <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) | > 4 |
+| <a name="provider_azurerm.tooling"></a> [azurerm.tooling](#provider\_azurerm.tooling) | > 4 |
 
 ## Modules
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_app_service"></a> [app\_service](#module\_app\_service) | github.com/Planning-Inspectorate/infrastructure-modules.git//modules/node-app-service | 1.40 |
-| <a name="module_azure_region"></a> [azure\_region](#module\_azure\_region) | claranet/regions/azurerm | 4.2.1 |
-| <a name="module_front_office_subscribers"></a> [front\_office\_subscribers](#module\_front\_office\_subscribers) | github.com/Planning-Inspectorate/infrastructure-modules.git//modules/node-function-app | 1.40 |
+| <a name="module_app_service"></a> [app\_service](#module\_app\_service) | github.com/Planning-Inspectorate/infrastructure-modules.git//modules/node-app-service | 1.57 |
+| <a name="module_azure_region"></a> [azure\_region](#module\_azure\_region) | claranet/regions/azurerm | 9.0.0 |
+| <a name="module_front_office_subscribers"></a> [front\_office\_subscribers](#module\_front\_office\_subscribers) | github.com/Planning-Inspectorate/infrastructure-modules.git//modules/node-function-app | 1.57 |
 
 ## Resources
 
@@ -36,12 +36,14 @@ This module also contains some resources such as Service Bus and Function Apps r
 | [azurerm_private_dns_a_record.clamav](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/private_dns_a_record) | resource |
 | [azurerm_role_assignment.app_configuration_access](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
 | [azurerm_role_assignment.appeal_fo_representation_submission_send_service_bus_role](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
+| [azurerm_role_assignment.appeal_group_c_service_bus_role](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
 | [azurerm_role_assignment.appeal_representation_service_bus_role](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
 | [azurerm_role_assignment.appeals_docs_api_bo_storage_account_role](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
 | [azurerm_role_assignment.appeals_docs_api_bo_storage_container_role](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
 | [azurerm_role_assignment.appeals_fo_api_send_appellant_submission_service_bus_role](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
 | [azurerm_role_assignment.appeals_fo_api_send_lpa_submission_service_bus_role](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
 | [azurerm_role_assignment.appeals_fo_document_service_bus_role](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
+| [azurerm_role_assignment.appeals_fo_event_estimate_service_bus_role](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
 | [azurerm_role_assignment.appeals_fo_event_service_bus_role](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
 | [azurerm_role_assignment.appeals_fo_has_case_service_bus_role](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
 | [azurerm_role_assignment.appeals_fo_s78_case_service_bus_role](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
@@ -50,8 +52,10 @@ This module also contains some resources such as Service Bus and Function Apps r
 | [azurerm_role_assignment.documents_access](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
 | [azurerm_role_assignment.listed_building_service_bus_role](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
 | [azurerm_role_assignment.write_dns_access](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
+| [azurerm_servicebus_subscription.appeal_group_c_fo](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/servicebus_subscription) | resource |
 | [azurerm_servicebus_subscription.appeals_fo_appeal_representation_topic_subscription](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/servicebus_subscription) | resource |
 | [azurerm_servicebus_subscription.appeals_fo_document_topic_subscription](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/servicebus_subscription) | resource |
+| [azurerm_servicebus_subscription.appeals_fo_event_estimate_topic_subscription](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/servicebus_subscription) | resource |
 | [azurerm_servicebus_subscription.appeals_fo_event_topic_subscription](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/servicebus_subscription) | resource |
 | [azurerm_servicebus_subscription.appeals_fo_has_case_topic_subscription](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/servicebus_subscription) | resource |
 | [azurerm_servicebus_subscription.appeals_fo_listed_building_topic_subscription](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/servicebus_subscription) | resource |
@@ -79,6 +83,7 @@ This module also contains some resources such as Service Bus and Function Apps r
 | <a name="input_appeals_feature_back_office_subscriber_enabled"></a> [appeals\_feature\_back\_office\_subscriber\_enabled](#input\_appeals\_feature\_back\_office\_subscriber\_enabled) | Feature toggle for appeals back office to front office service topic susbcription using azure functions | `bool` | `false` | no |
 | <a name="input_appeals_frontend_file_upload_debug_logging_enabled"></a> [appeals\_frontend\_file\_upload\_debug\_logging\_enabled](#input\_appeals\_frontend\_file\_upload\_debug\_logging\_enabled) | Toggles debug logging for file upload middleware | `bool` | `true` | no |
 | <a name="input_appeals_service_public_url"></a> [appeals\_service\_public\_url](#input\_appeals\_service\_public\_url) | The public URL for the Appeals Service frontend web app | `string` | n/a | yes |
+| <a name="input_appellant_statement_enabled"></a> [appellant\_statement\_enabled](#input\_appellant\_statement\_enabled) | A switch to determine if appellant statement journeys are enabled | `bool` | `false` | no |
 | <a name="input_back_office_document_storage_api_host"></a> [back\_office\_document\_storage\_api\_host](#input\_back\_office\_document\_storage\_api\_host) | The full URI for the storage account used for back office documents | `string` | n/a | yes |
 | <a name="input_back_office_service_bus_namespace_name"></a> [back\_office\_service\_bus\_namespace\_name](#input\_back\_office\_service\_bus\_namespace\_name) | Namespace of Back Office Service Bus instance | `string` | n/a | yes |
 | <a name="input_bo_appeals_document_container_id"></a> [bo\_appeals\_document\_container\_id](#input\_bo\_appeals\_document\_container\_id) | ID of the Back Office storage container for appeals docs | `string` | n/a | yes |
@@ -93,6 +98,7 @@ This module also contains some resources such as Service Bus and Function Apps r
 | <a name="input_function_apps_storage_account"></a> [function\_apps\_storage\_account](#input\_function\_apps\_storage\_account) | The name of the storage account used by the Function Apps | `string` | n/a | yes |
 | <a name="input_function_apps_storage_account_access_key"></a> [function\_apps\_storage\_account\_access\_key](#input\_function\_apps\_storage\_account\_access\_key) | The access key for the storage account | `string` | n/a | yes |
 | <a name="input_google_analytics_id"></a> [google\_analytics\_id](#input\_google\_analytics\_id) | The id used to connect the frontend app to Google Analytics | `string` | n/a | yes |
+| <a name="input_google_tag_manager_enabled"></a> [google\_tag\_manager\_enabled](#input\_google\_tag\_manager\_enabled) | Indicates whether google tag manager is enabled for App Service | `bool` | `false` | no |
 | <a name="input_google_tag_manager_id"></a> [google\_tag\_manager\_id](#input\_google\_tag\_manager\_id) | The id used to connect the frontend app to Google Tag Manager | `string` | n/a | yes |
 | <a name="input_horizon_url"></a> [horizon\_url](#input\_horizon\_url) | The URL used to connect to Horizon | `string` | n/a | yes |
 | <a name="input_integration_functions_app_service_plan_id"></a> [integration\_functions\_app\_service\_plan\_id](#input\_integration\_functions\_app\_service\_plan\_id) | The id of the integration functions app service plan | `string` | n/a | yes |
@@ -102,8 +108,11 @@ This module also contains some resources such as Service Bus and Function Apps r
 | <a name="input_key_vault_uri"></a> [key\_vault\_uri](#input\_key\_vault\_uri) | The URI of the Key Vault | `string` | n/a | yes |
 | <a name="input_location"></a> [location](#input\_location) | The location the App Services are deployed to in slug format e.g. 'uk-south' | `string` | n/a | yes |
 | <a name="input_log_analytics_workspace_id"></a> [log\_analytics\_workspace\_id](#input\_log\_analytics\_workspace\_id) | The ID of the Azure Monitor Log Analytics Workspace | `string` | n/a | yes |
+| <a name="input_log_analytics_workspace_key"></a> [log\_analytics\_workspace\_key](#input\_log\_analytics\_workspace\_key) | The key of the Azure Monitor Log Analytics Workspace | `string` | n/a | yes |
+| <a name="input_log_analytics_workspace_uuid"></a> [log\_analytics\_workspace\_uuid](#input\_log\_analytics\_workspace\_uuid) | The UUID of the Azure Monitor Log Analytics Workspace | `string` | n/a | yes |
 | <a name="input_logger_level"></a> [logger\_level](#input\_logger\_level) | The level of logging enabled for applications in the environment e.g. info | `string` | `"info"` | no |
-| <a name="input_max_file_upload_size_in_bytes"></a> [max\_file\_upload\_size\_in\_bytes](#input\_max\_file\_upload\_size\_in\_bytes) | Max number of bytes allowed in a file upload | `string` | `"26214400"` | no |
+| <a name="input_max_file_upload_size_in_bytes"></a> [max\_file\_upload\_size\_in\_bytes](#input\_max\_file\_upload\_size\_in\_bytes) | Max number of bytes allowed in a file upload | `string` | `"52428800"` | no |
+| <a name="input_max_file_upload_size_in_bytes_ip"></a> [max\_file\_upload\_size\_in\_bytes\_ip](#input\_max\_file\_upload\_size\_in\_bytes\_ip) | Max number of bytes allowed in a file upload for interested party users | `string` | `"26214400"` | no |
 | <a name="input_monitoring_alerts_enabled"></a> [monitoring\_alerts\_enabled](#input\_monitoring\_alerts\_enabled) | Indicates whether Azure Monitor alerts are enabled for App Service | `bool` | `false` | no |
 | <a name="input_node_environment"></a> [node\_environment](#input\_node\_environment) | The node environment to be used for applications in this environment e.g. development | `string` | `"development"` | no |
 | <a name="input_private_endpoint_enabled"></a> [private\_endpoint\_enabled](#input\_private\_endpoint\_enabled) | A switch to determine if Private Endpoint should be enabled for backend App Services | `bool` | `true` | no |
@@ -113,9 +122,10 @@ This module also contains some resources such as Service Bus and Function Apps r
 | <a name="input_rule_6_enabled"></a> [rule\_6\_enabled](#input\_rule\_6\_enabled) | A switch to determine if rule 6 journeys are enabled | `bool` | `false` | no |
 | <a name="input_scoping_opinion_enabled"></a> [scoping\_opinion\_enabled](#input\_scoping\_opinion\_enabled) | A switch to determine if scoping opinion questions are enabled | `bool` | `false` | no |
 | <a name="input_service_bus_appeal_fo_representation_submission_topic_id"></a> [service\_bus\_appeal\_fo\_representation\_submission\_topic\_id](#input\_service\_bus\_appeal\_fo\_representation\_submission\_topic\_id) | ID for the appeals fo representation submission topic | `string` | n/a | yes |
-| <a name="input_service_bus_appeal_representation_topic_id"></a> [service\_bus\_appeal\_representation\_topic\_id](#input\_service\_bus\_appeal\_representation\_topic\_id) | ID for the appeals fo representation topic | `string` | n/a | yes |
 | <a name="input_service_bus_appeal_group_c_topic_id"></a> [service\_bus\_appeal\_group\_c\_topic\_id](#input\_service\_bus\_appeal\_group\_c\_topic\_id) | ID for the appeal group C topic | `string` | n/a | yes |
+| <a name="input_service_bus_appeal_representation_topic_id"></a> [service\_bus\_appeal\_representation\_topic\_id](#input\_service\_bus\_appeal\_representation\_topic\_id) | ID for the appeals fo representation topic | `string` | n/a | yes |
 | <a name="input_service_bus_appeals_bo_document_topic_id"></a> [service\_bus\_appeals\_bo\_document\_topic\_id](#input\_service\_bus\_appeals\_bo\_document\_topic\_id) | ID for the appeals case data topic | `string` | n/a | yes |
+| <a name="input_service_bus_appeals_bo_event_estimate_topic_id"></a> [service\_bus\_appeals\_bo\_event\_estimate\_topic\_id](#input\_service\_bus\_appeals\_bo\_event\_estimate\_topic\_id) | ID for the appeals event estimate case data topic | `string` | n/a | yes |
 | <a name="input_service_bus_appeals_bo_event_topic_id"></a> [service\_bus\_appeals\_bo\_event\_topic\_id](#input\_service\_bus\_appeals\_bo\_event\_topic\_id) | ID for the appeals event case data topic | `string` | n/a | yes |
 | <a name="input_service_bus_appeals_bo_has_case_topic_id"></a> [service\_bus\_appeals\_bo\_has\_case\_topic\_id](#input\_service\_bus\_appeals\_bo\_has\_case\_topic\_id) | ID for the appeals HAS case data topic | `string` | n/a | yes |
 | <a name="input_service_bus_appeals_bo_s78_case_topic_id"></a> [service\_bus\_appeals\_bo\_s78\_case\_topic\_id](#input\_service\_bus\_appeals\_bo\_s78\_case\_topic\_id) | ID for the appeals s78 case data topic | `string` | n/a | yes |
@@ -124,6 +134,7 @@ This module also contains some resources such as Service Bus and Function Apps r
 | <a name="input_service_bus_appeals_fo_lpa_response_submission_topic_id"></a> [service\_bus\_appeals\_fo\_lpa\_response\_submission\_topic\_id](#input\_service\_bus\_appeals\_fo\_lpa\_response\_submission\_topic\_id) | ID for the appeals fo front office LPA response submission topic | `string` | n/a | yes |
 | <a name="input_service_bus_config"></a> [service\_bus\_config](#input\_service\_bus\_config) | service bus configuration | <pre>object({<br/>    default_topic_ttl            = string<br/>    bo_internal_subscription_ttl = string<br/>    bo_subscription_ttl          = string<br/>    fo_subscription_ttl          = string<br/>  })</pre> | n/a | yes |
 | <a name="input_service_bus_listed_building_topic_id"></a> [service\_bus\_listed\_building\_topic\_id](#input\_service\_bus\_listed\_building\_topic\_id) | ID for the listed building topic | `string` | n/a | yes |
+| <a name="input_service_bus_topic"></a> [service\_bus\_topic](#input\_service\_bus\_topic) | BO Submission and Topic names | <pre>object({<br/>    submission = object({<br/>      appellant         = string<br/>      lpa_questionnaire = string<br/>      representation    = string<br/>    })<br/>    topic = object({<br/>      appeal_has            = string<br/>      appeal_s78            = string<br/>      document              = string<br/>      event                 = string<br/>      listed_building       = string<br/>      service_user          = string<br/>      appeal_representation = string<br/>      event_estimate        = string<br/>      appeal_group_c        = string<br/>    })<br/>  })</pre> | <pre>{<br/>  "submission": {<br/>    "appellant": "appeal-fo-appellant-submission",<br/>    "lpa_questionnaire": "appeal-fo-lpa-questionnaire-submission",<br/>    "representation": "appeal-fo-representation-submission"<br/>  },<br/>  "topic": {<br/>    "appeal_group_c": "appeal-group-c",<br/>    "appeal_has": "appeal-has",<br/>    "appeal_representation": "appeal-representation",<br/>    "appeal_s78": "appeal-s78",<br/>    "document": "appeal-document",<br/>    "event": "appeal-event",<br/>    "event_estimate": "appeal-event-estimate",<br/>    "listed_building": "listed-building",<br/>    "service_user": "appeal-service-user"<br/>  }<br/>}</pre> | no |
 | <a name="input_service_name"></a> [service\_name](#input\_service\_name) | The name of the service the Azure App Services are part of | `string` | n/a | yes |
 | <a name="input_srv_admin_monitoring_email"></a> [srv\_admin\_monitoring\_email](#input\_srv\_admin\_monitoring\_email) | Email for the Horizon failure team | `string` | n/a | yes |
 | <a name="input_srv_notify_appeal_received_notification_email_to_appellant_template_id"></a> [srv\_notify\_appeal\_received\_notification\_email\_to\_appellant\_template\_id](#input\_srv\_notify\_appeal\_received\_notification\_email\_to\_appellant\_template\_id) | A template ID required by the Appeals Service API | `string` | n/a | yes |

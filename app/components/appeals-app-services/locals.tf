@@ -36,7 +36,7 @@ locals {
         DOCS_API_PATH                             = "/opt/app/api"
         DOCUMENTS_SERVICE_API_TIMEOUT             = var.api_timeout
         DOCUMENTS_SERVICE_API_URL                 = "https://pins-app-${var.service_name}-documents-api-${var.resource_suffix}.azurewebsites.net/"
-        FEATURE_FLAG_GOOGLE_TAG_MANAGER           = false
+        FEATURE_FLAG_GOOGLE_TAG_MANAGER           = var.google_tag_manager_enabled
         FEATURE_FLAG_NEW_APPEAL_JOURNEY           = true
         FILE_UPLOAD_DEBUG                         = var.appeals_frontend_file_upload_debug_logging_enabled
         FILE_UPLOAD_MAX_FILE_SIZE_BYTES           = var.max_file_upload_size_in_bytes
